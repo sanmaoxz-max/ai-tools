@@ -1,0 +1,48 @@
+[
+  {
+    "category": "聊天与写作",
+    "tools": [
+      {
+        "name": "ChatGPT",
+        "link": "https://chat.openai.com/",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg",
+        "desc": "智能对话与内容生成"
+      },
+      {
+        "name": "Claude AI",
+        "link": "https://claude.ai/",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Claude_logo.svg",
+        "desc": "Anthropic 出品的自然语言助手"
+      },
+      {
+        "name": "Notion AI",
+        "link": "https://www.notion.so/product/ai",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Notion-logo.svg",
+        "desc": "AI文案与知识管理助手"
+      }
+    ]
+  },
+  {
+    "category": "图像与设计",
+    "tools": [
+      {
+        "name": "Midjourney",
+        "link": "https://www.midjourney.com/",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Midjourney-logo.png",
+        "desc": "AI 图像生成"
+      },
+      {
+        "name": "Canva AI",
+        "link": "https://www.canva.com/magic-write/",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Canva_Logo.png",
+        "desc": "AI 设计工具"
+      },
+      {
+        "name": "Runway ML",
+        "link": "https://runwayml.com/",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Runwayml-logo.png",
+        "desc": "AI 视频与图像创作"
+      }
+    ]
+  }
+]
